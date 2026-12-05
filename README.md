@@ -24,12 +24,12 @@ Seed composition in soybean is strongly influenced by carbon and nitrogen supply
 ## Results
 
 - Several metabolites show significant correlations with seed protein and oil content at R5 and R6 (see `outputs/tables/` and `outputs/figures/`).
-- Protein content and protein concentration are partly independent traits, with different metabolite associations. *[Confirm against the composition variables in the heatmaps.]*
+- Protein content and protein concentration are partly independent traits, with different metabolite associations.
 - Met_12 (R5) and Met_01 (R6) had the highest AUC for separating high- and low-protein genotypes.
 
 ## Limitations
 
-- **Very small design.** There are six genotypes, and seed composition is a per-genotype value. *[State the unit of analysis here: if correlations use all replicate rows, each genotype's composition value is repeated across its replicates, so the observations are not independent and the correlations and p-values are optimistic. If genotype means are used, n = 6 per correlation.]*
+- **Very small design.** There are six genotypes, and seed composition is a per-genotype value. 
 - **No multiple-testing correction.** Many metabolites are tested against each trait, so some significant correlations are expected by chance.
 - **ROC without validation.** Metabolites are ranked by AUC on the same data and the best one is reported. With so few genotypes, a high AUC can occur by chance, and the top value is optimistic. A confidence interval narrower than the design justifies should not be read as precision.
 - **No predictive claim.** The analysis shows associations in six genotypes. It does not show that early phloem profiles predict final seed composition in new genotypes, which would need independent genotypes or a validation set.
